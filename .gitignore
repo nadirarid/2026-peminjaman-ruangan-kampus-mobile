@@ -1,0 +1,14 @@
+# .gitignore
+*.log
+*.lock
+*.swp
+.DS_Store
+.android/
+.ios/
+build/
+flutter/
+.packages
+pubspec.lock
+.env
+.env.production
+.env.development
